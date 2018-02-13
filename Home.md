@@ -33,6 +33,6 @@ La référence des affichages est a l origine en haut a gauche. Le truc est qu o
 **Installation:**
 Encore une fois,
 - Téléchargez et installez processing (win, linux, mac)
-- Chargez le fichier jauge.pde
+- Chargez le fichier jauge_simple.pde
 - Clic sur le triangle en haut a gauche dans processing, et ca s execute !
 - La souris sert a faire changer la variable d entrée
