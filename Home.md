@@ -24,7 +24,7 @@ Les couleurs de fond et des zones sont également faciles a trouver et modifier.
 L aiguille, soit une simple barre, soit un symbole plus évolué.
 Dans cet exemple, c est une température qui va jusqu a 150 degrés sur 3/4 de tours. 
 
-En tout cas, c'est une bonne introduction a processing. Si vous ne connaissez pas, il y a d'excellents tutos en ligne et des exemples a foison. C est le moment.
+En tout cas, c'est une bonne introduction a processing. Si vous ne connaissez pas, il y a d'excellents tutos en ligne et plein d'exemples. C est le moment.
 Si vous venez du monde Arduino, tentez le coup! Installez la dernière version de processing.
 Passez quelques dizaines de minutes sur les tuto. (Oui, c est de l anglais, bon, mais vous êtes modernes...) C est de l open source, bien sur.
 Les exemples sont la pour vous aider.
