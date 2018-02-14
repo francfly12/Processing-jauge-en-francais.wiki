@@ -8,7 +8,7 @@ Surtout, j ai essaye de faire un programme propre et bien documenté. Tout est c
 et si des papi comme moi y arrivent, vous pouvez... Essayez, c est assez simple.
 
 Donc, ça permet d afficher une valeur sur un écran de PC (ou de raspberry).
-Le morceau de code en processing affiche une variable, et est facile a adapter pour tout ce que l'on voudra. On pense a des paramètres moteurs (ULM) , mais ça peut servir a bien d'autres choses.
+Le morceau de code en processing affiche une variable, et est facile a adapter pour tout ce que l'on voudra. On pense a des paramètres moteurs (Moto,ULM) , mais ça peut servir a bien d'autres choses.
 
 Ce qu il faut :
 - Une valeur a afficher. En général, elle va provenir d'un capteur; une carte Arduino fera l affaire, ou un contrôleur de moteur, ou tout autre chose. En principe cela arrive par le port série, mais on peut penser a la modifier d une autre façon, capteur directement sur la carte, potard, bouton, etc... Mais ici, je ne décris pas cette partie la,  Dans ce morceau de code, la valeur se pilote en montant et descendant la souris. Bref, elle est déjà la.
